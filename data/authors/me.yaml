@@ -47,14 +47,16 @@ skills:
   - name: "Technical Skills"
     items:
       - label: "Stata"
-        level: 4
+        description: "Advanced"
       - label: "R"
-        level: 4
+        description: "Advanced"
+      - label: "Python"
+        description: "Working knowledge"
   - name: "Methods"
     items:
-      - label: "Multivariate Statistics"
-      - label: "Causal Inference & Policy Evaluation"
-      - label: "Bayesian Modeling"
+      - label: "Quantitative Methods"
+      - label: "Statistical Data Analysis"
+      - label: "Survey Research"
 languages:
   - name: "German"
     label: "Native"
