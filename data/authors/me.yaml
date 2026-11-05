@@ -7,32 +7,42 @@ name:
   family: "Krenz"
 status:
   icon: "👨‍💻"
-role: "Master's Student"
-bio: "M.A. Student in Political Science at the University of Potsdam. Particularly interested in quantitative methods, programming for data analysis, and political science."
+role: "M.A. Student, Political Science"
+bio: "M.A. student in Political Science at the University of Potsdam, currently on an exchange semester at Duke University. Focused on quantitative methods, in particular causal inference and policy evaluation."
 interests:
-  - "Multivariate Statistics"
-  - "Programming for Data Analysis"
-  - "Political Science"
+  - "Causal Inference & Policy Evaluation"
+  - "Microeconometrics"
+  - "Bayesian Modeling"
+  - "Programming for Data Analysis (R, Stata)"
 education:
+  - degree: "Exchange Semester, Political Science (Graduate School)"
+    institution: "Duke University"
+    start: "2026-08-01"
+    end: "2026-12-31"
+    year: "Fall 2026"
+    summary: "Graduate exchange semester during my M.A. Coursework: Applied Bayesian Modeling, Computational Methods and Causal Analysis, Practical Data Science I.\n"
   - degree: "M.A. Political Science"
     institution: "University of Potsdam"
     start: "2025-10-01"
     end: ""
+    year: "Since Oct 2025"
   - degree: "Semester abroad (part of B.A.)"
     institution: "University of Antwerp"
     start: "2024-09-11"
     end: "2025-01-27"
+    year: "Sep 2024 – Jan 2025"
     summary: "Studied Political Science abroad during the fifth semester of my Bachelor’s degree.\n"
   - degree: "B.A. Politics, Administration & Organization"
     institution: "University of Potsdam"
     start: "2022-10-01"
     end: "2025-09-30"
+    year: "Oct 2022 – Sep 2025"
 experience:
-  - role: "Student Assistant - Humboldt University of Berlin"
+  - role: "Student Assistant / Tutor, Department of Empirical Social Research"
     organization: "Humboldt University of Berlin"
     start: "2025-04-01"
     end: "2026-03-31"
-    summary: "Teached and supported tutorials in quantitative methods and data analysis for social science students.\n"
+    summary: "Taught weekly tutorials in quantitative methods and supported social science students in applying R and Stata to empirical research projects.\n"
 skills:
   - name: "Technical Skills"
     items:
@@ -40,7 +50,11 @@ skills:
         level: 4
       - label: "R"
         level: 4
-  - name: "Multivariate Statistics"
+  - name: "Methods"
+    items:
+      - label: "Multivariate Statistics"
+      - label: "Causal Inference & Policy Evaluation"
+      - label: "Bayesian Modeling"
 languages:
   - name: "German"
     label: "Native"
@@ -50,6 +64,9 @@ languages:
     level: ""
 weight: null
 links:
+  - icon: "hero/envelope"
+    url: "mailto:krenz1@uni-potsdam.de"
+    label: "Email"
   - icon: "brands/linkedin"
-    url: "https://www.linkedin.com/in/max-friedrich-krenz-4339613a1/?originalSubdomain=de"
+    url: "https://www.linkedin.com/in/max-friedrich-krenz-4339613a1/"
     label: "LinkedIn"

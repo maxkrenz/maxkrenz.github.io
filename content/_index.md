@@ -29,7 +29,7 @@ sections:
     content:
       title: "📚 Academic Profile"
       subtitle: ""
-      text: "I am an M.A. Political Science student with a strong focus on quantitative methods. My academic trajectory includes a study term abroad at the University of Antwerp and coursework spanning political science, empirical research methods, and quantitative analysis. Alongside my studies, I worked as a tutor in empirical social research at Humboldt University of Berlin. My research interests span political economy, public policy, and political behavior, with a particular focus on using large-scale survey data and reproducible workflows in R and Stata to study attitudes, institutions, and policy outcomes."
+      text: "I am an M.A. Political Science student at the University of Potsdam with a strong focus on quantitative methods. In fall 2026 I am spending an exchange semester at Duke University, where my coursework covers applied Bayesian modeling, computational methods and causal analysis, and practical data science. During my B.A., I studied abroad at the University of Antwerp. From 2025 to 2026, I worked as a tutor in empirical social research at Humboldt University of Berlin, teaching weekly classes in quantitative methods with R and Stata. My research interests span political economy, public policy, and political behavior, with a particular focus on causal inference and policy evaluation using large-scale survey data and reproducible workflows in R and Stata."
     design:
       columns: "1"
     oe: "section-acdc8682"
